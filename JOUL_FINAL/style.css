@@ -1,0 +1,945 @@
+/* JOUL - student rental building
+   one stylesheet for every page */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'DM Sans', Verdana, sans-serif;
+    background-color: #f6f0e4;
+    color: #14213d;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+h1, h2, h3 {
+    font-family: 'Archivo Black', Impact, sans-serif;
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2.4rem;
+    margin-bottom: 0.8rem;
+}
+
+h2 {
+    font-size:1.7rem;
+    margin-bottom: 0.6rem;
+}
+
+h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.3rem;
+}
+
+p {
+    margin-bottom: 0.9rem;
+}
+
+
+/* ---------- links ---------- */
+a:link {
+    color: #1c6f65;
+}
+
+a:visited {
+    color: #7a4f8c;
+}
+
+a:hover {
+    color: #d9500f;
+}
+
+
+a:active {
+    color: #14213d;
+    background-color: #ffd23f;
+}
+
+
+/* ---------- header and navigation ---------- */
+header {
+    background-color: #14213d;
+    border-bottom: 5px solid #ffd23f;
+    padding: 0.8rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.5rem;
+}
+
+.logo:link,
+.logo:visited {
+    font-family: 'Archivo Black', Impact, sans-serif;
+    font-size: 2rem;
+    letter-spacing:3px;
+    color: #ffd23f;
+    text-decoration: none;
+}
+
+.logo:hover {
+    color:#ffffff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap:wrap;
+    gap: 0.5rem;
+}
+
+nav a:link,
+nav a:visited {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.4rem 1rem;
+    border:2px solid #14213d;
+    border-radius: 20px;
+}
+
+
+nav a:hover {
+    background-color: #ffd23f;
+    border-color: #ffd23f;
+    color: #14213d;
+}
+
+
+nav a:active {
+    background-color: #ff6b2c;
+    border-color: #ff6b2c;
+    color: #ffffff;
+}
+
+/* the page you are on */
+nav a.current:link,
+nav a.current:visited {
+    border-color: #ffd23f;
+    color:#ffd23f;
+}
+
+
+nav a.current:hover {
+    color:#14213d;
+}
+
+
+/* ---------- main area ---------- */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2.5rem 0 3rem;
+}
+
+
+.block {
+    margin-bottom: 3.5rem;
+}
+
+/* small label above a heading */
+.tag {
+    display: inline-block;
+    background-color: #ffd23f;
+    border: 2px solid #14213d;
+    padding: 0.1rem 0.7rem;
+    font-size: 0.8rem;
+    font-weight:bold;
+    text-transform:uppercase;
+    margin-bottom: 0.7rem;
+    transform: rotate(-2deg);
+}
+
+/* ---------- buttons ---------- */
+.btn:link,
+.btn:visited,
+button {
+    display: inline-block;
+    background-color: #ff6b2c;
+    color: #ffffff;
+    border: 3px solid #14213d;
+    border-radius: 8px;
+    padding:0.6rem 1.4rem;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight:bold;
+    text-decoration: none;
+    box-shadow: 4px 4px 0 #14213d;
+    cursor: pointer;
+}
+
+.btn:hover,
+button:hover {
+    background-color: #ffd23f;
+    color: #14213d;
+}
+
+
+.btn:active,
+button:active {
+    background-color: #2a9d8f;
+    color:#ffffff;
+    box-shadow: 1px 1px 0 #14213d;
+}
+
+
+/* second kind of button, white */
+.btn.outline:link,
+.btn.outline:visited,
+button[type="reset"] {
+    background-color: #ffffff;
+    color: #14213d;
+}
+
+.btn.outline:hover,
+button[type="reset"]:hover {
+    background-color: #8ecae6;
+}
+
+
+.btn-row {
+    margin-top:1.2rem;
+}
+
+
+.btn-row .btn {
+    margin-right: 1rem;
+    margin-bottom: 0.8rem;
+}
+
+/* ---------- home: top part ---------- */
+.hero {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero h1 {
+    font-size: 3.3rem;
+}
+
+.hero h1 em {
+    font-style: normal;
+    background-color: #ffd23f;
+    padding:0 0.2em;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    max-width: 34rem;
+}
+
+.hero-photo {
+    position: relative;
+    width:22rem;
+    flex-shrink:0;
+    border: 4px solid #14213d;
+    box-shadow: 8px 8px 0 #ff6b2c;
+    background-color: #8ecae6;
+}
+
+
+.sticker {
+    position: absolute;
+    right: -1rem;
+    bottom: 2rem;
+    background-color: #ffd23f;
+    border: 3px solid #14213d;
+    padding: 0.4rem 0.9rem;
+    font-family: 'Archivo Black', Impact, sans-serif;
+    transform: rotate(5deg);
+}
+
+
+/* ---------- tables ---------- */
+.table-wrap{
+    overflow-x: auto;
+    border: 3px solid #14213d;
+    background-color: #ffffff;
+    margin-top: 1rem;
+    max-width: 700px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #14213d;
+    color: #ffd23f;
+    text-align: left;
+    padding: 0.7rem 1rem;
+}
+
+td {
+    padding: 0.7rem 1rem;
+    border-top: 1px solid #d9d2c1;
+}
+
+
+td:first-child {
+    font-weight: bold;
+}
+
+/* ---------- home: included + how to rent ---------- */
+.two-col {
+    display: flex;
+    gap: 3rem;
+}
+
+
+.two-col div {
+    flex: 1;
+}
+
+.perks,
+.steps {
+    margin-left: 1.3rem;
+}
+
+.perks li,
+.steps li {
+    margin-bottom: 0.5rem;
+}
+
+.cta{
+    background-color: #14213d;
+    color: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+
+.cta h2 {
+    color: #ffd23f;
+}
+
+/* ---------- rooms page (3 big panels) ---------- */
+.rooms-intro {
+    text-align: center;
+    padding: 2.2rem 5% 1.6rem;
+}
+
+
+.room-container {
+    display: flex;
+    height: 32rem;
+    border-top: 4px solid #14213d;
+}
+
+.room-box{
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+    border-right: 4px solid #14213d;
+}
+
+.room-box:last-child {
+    border-right: none;
+}
+
+.room-box:link,
+.room-box:visited {
+    color:#ffffff;
+    text-decoration: none;
+}
+
+.room-box:active {
+    background-color: #14213d;
+}
+
+
+.room-box img {
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.room-text {
+    position:absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 5rem 2rem 2rem;
+    background: linear-gradient(to top, rgba(20, 33, 61, 0.95), rgba(20, 33, 61, 0));
+}
+
+.room-text h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.2rem;
+}
+
+
+.room-price {
+    font-family: 'Archivo Black', Impact, sans-serif;
+    font-size:2rem;
+    color: #ffd23f;
+    margin-bottom: 0.5rem;
+}
+
+
+.room-cta {
+    font-weight: bold;
+    border-bottom: 3px solid #ff6b2c;
+}
+
+/* ---------- room list pages ---------- */
+.page-title {
+    margin-bottom: 2rem;
+}
+
+
+.listings {
+    margin-bottom: 2rem;
+}
+
+
+.room-card {
+    display: flex;
+    background-color: #ffffff;
+    border: 3px solid #14213d;
+    box-shadow: 6px 6px 0 #14213d;
+    margin-bottom: 1.8rem;
+}
+
+
+.room-card img {
+    width: 38%;
+    object-fit: cover;
+    border-right: 3px solid #14213d;
+}
+
+.room-details {
+    flex: 1;
+    padding: 1.4rem 1.7rem;
+}
+
+.room-specs {
+    font-weight: bold;
+    color: #5b6275;
+    font-size: 0.9rem;
+}
+
+.room-description p {
+    font-size:0.92rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-footer {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding-top:0.9rem;
+}
+
+.listing-price {
+    font-family: 'Archivo Black', Impact, sans-serif;
+    font-size: 1.6rem;
+    color: #d9500f;
+    margin-bottom: 0;
+}
+
+.listing-price span {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.85rem;
+    color: #5b6275;
+}
+
+
+/* ---------- commodities ---------- */
+.commodities-layout {
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start;
+}
+
+
+.overview {
+    position: relative;
+    width: 20rem;
+    border: 4px solid #14213d;
+    box-shadow: 8px 8px 0 #2a9d8f;
+}
+
+
+/* clickable windows on the photo, in % so they scale with it */
+.spot {
+    position: absolute;
+}
+
+.spot:hover,
+.spot:focus {
+    background-color:rgba(255, 107, 44, 0.4);
+    outline: 3px solid #ff6b2c;
+}
+
+.spot-laundry { left: 36.4%; top: 17.4%; width: 16.7%; height: 7.8%; }
+.spot-gym     { left: 36.9%; top: 55.6%; width: 37.6%; height: 8.8%; }
+.spot-lounge  { left: 52.4%; top: 78.8%; width: 22.6%; height: 9.2%; }
+
+.commodities-list{
+    flex: 1;
+    max-width: 26rem;
+}
+
+.commodities-list p {
+    color: #5b6275;
+}
+
+.commodity{
+    display: flex;
+    align-items: center;
+    gap:1.2rem;
+    background-color: #ffffff;
+    border:3px solid #14213d;
+    border-left-width: 12px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 1rem;
+}
+
+
+.commodity:link,
+.commodity:visited {
+    color: #14213d;
+    text-decoration: none;
+}
+
+
+.commodity:hover {
+    background-color: #fff3c4;
+}
+
+.commodity:active {
+    background-color: #ffd23f;
+}
+
+.commodity.laundry { border-left-color: #a9d98f; }
+.commodity.gym     { border-left-color: #f0c48a; }
+.commodity.lounge  { border-left-color: #8ecae6; }
+
+.commodity .icon {
+    width: 2.8rem;
+    height: 2.8rem;
+    flex-shrink: 0;
+}
+
+
+.commodity h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0;
+}
+
+/* laundry form */
+.booking {
+    max-width: 28rem;
+}
+
+fieldset {
+    background-color: #ffffff;
+    border: 3px solid #14213d;
+    padding:0.4rem 1.2rem 1.2rem;
+    margin-bottom: 1.2rem;
+}
+
+
+legend {
+    font-family: 'Archivo Black', Impact, sans-serif;
+    background-color: #ffd23f;
+    border: 2px solid #14213d;
+    padding: 0 0.6rem;
+    font-size: 0.95rem;
+}
+
+label {
+    display: block;
+    margin-top: 0.8rem;
+    font-weight: bold;
+    font-size:0.9rem;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    margin-top: 0.25rem;
+    padding: 0.55rem;
+    border: 2px solid #14213d;
+    border-radius: 4px;
+    background-color: #fffdf7;
+    font: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid #ffd23f;
+    background-color: #ffffff;
+}
+
+.choice {
+    margin-top: 0.5rem;
+}
+
+
+.choice input,
+.choice label {
+    display: inline;
+    margin: 0;
+    font-weight:normal;
+    font-size: 1rem;
+}
+
+.form-buttons button {
+    margin-right: 1rem;
+}
+
+/* gym */
+.gym-layout {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+.main-vid {
+    flex: 2;
+    background-color: #000000;
+    border: 3px solid #14213d;
+    box-shadow: 6px 6px 0 #14213d;
+}
+
+.main-vid iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;
+}
+
+.playlist-box {
+    flex: 1;
+    background-color: #ffffff;
+    border: 3px solid #14213d;
+    max-height:26rem;
+    overflow-y: auto;
+}
+
+.playlist-box h2 {
+    font-size: 1.1rem;
+    padding: 0.9rem 1rem 0.4rem;
+    margin-bottom: 0;
+}
+
+.playlist {
+    list-style: none;
+}
+
+.playlist-item {
+    border-top: 1px solid #e3dccb;
+}
+
+.playlist-item a {
+    display: flex;
+    gap: 0.7rem;
+    padding: 0.6rem 1rem;
+    text-decoration: none;
+}
+
+
+.playlist-item a:link,
+.playlist-item a:visited {
+    color: #14213d;
+}
+
+
+.playlist-item a:hover {
+    background-color: #fff3c4;
+}
+
+.playlist-item a:active {
+    background-color: #ffd23f;
+}
+
+.thumbnail {
+    width: 38%;
+}
+
+
+.thumbnail img {
+    width: 100%;
+    aspect-ratio:16 / 9;
+    object-fit:cover;
+}
+
+
+.vid-info p {
+    margin-bottom: 0;
+    font-size: 0.8rem;
+    line-height: 1.35;
+}
+
+
+.vid-info p:first-child {
+    font-size: 0.88rem;
+    font-weight: bold;
+}
+
+/* lounge */
+.lounge-block {
+    margin-bottom: 2rem;
+}
+
+/* ---------- contact ---------- */
+.contact-details {
+    max-width:30rem;
+    background-color: #ffd23f;
+    border: 3px solid #14213d;
+    box-shadow:5px 5px 0 #14213d;
+    padding: 1.3rem;
+    margin-top: 1rem;
+}
+
+.contact-details ul {
+    list-style: none;
+}
+
+.contact-details li {
+    margin-bottom: 0.5rem;
+}
+
+.contact-form {
+    max-width: 38rem;
+}
+
+
+.inline-label {
+    display: inline;
+    font-weight:normal;
+    font-size: 1rem;
+    margin-right: 1rem;
+}
+
+/* ---------- footer ---------- */
+footer {
+    background-color: #14213d;
+    color: #cfd6e6;
+    border-top:5px solid #ff6b2c;
+    text-align:center;
+    padding: 1.5rem 5%;
+    font-size: 0.85rem;
+}
+
+footer p {
+    margin-bottom:0.2rem;
+}
+
+
+/* ---------- tablet ---------- */
+@media (max-width: 900px) {
+    .hero,
+    .two-col,
+    .gym-layout,
+    .commodities-layout{
+        flex-direction: column;
+    }
+
+    .hero {
+        gap: 2rem;
+        align-items: flex-start;
+    }
+
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+
+    .two-col {
+        gap: 1.5rem;
+    }
+
+    .gym-layout .main-vid,
+    .gym-layout .playlist-box{
+        width:100%;
+        flex: none;
+    }
+
+    .commodities-list {
+        max-width: none;
+        width: 100%;
+    }
+
+    /* the three panels stack up */
+    .room-container {
+        flex-direction: column;
+        height: auto;
+    }
+
+
+    .room-box {
+        flex:none;
+        height: 20rem;
+        border-right: none;
+        border-bottom: 4px solid #14213d;
+    }
+
+}
+
+
+/* ---------- phone ---------- */
+@media (max-width: 600px) {
+    header {
+        justify-content:center;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content:center;
+    }
+
+
+    main {
+        width: 92%;
+        padding: 1.8rem 0 2rem;
+    }
+
+    h1,
+    .hero h1 {
+        font-size:2rem;
+    }
+
+    .hero-photo {
+        width: 80%;
+    }
+
+
+    .room-card {
+        flex-direction: column;
+    }
+
+
+    .room-card img {
+        width: 100%;
+        height: 12rem;
+        border-right: none;
+        border-bottom: 3px solid #14213d;
+    }
+
+    .card-footer{
+        gap: 1rem;
+    }
+
+
+    .overview {
+        width: 80%;
+    }
+
+
+    th,
+    td {
+        padding: 0.5rem 0.6rem;
+        font-size: 0.88rem;
+    }
+}
+
+
+/* ---------- video on the home page ---------- */
+.tour video {
+    display: block;
+    width: 100%;
+    max-width: 40rem;
+    background-color: #000000;
+    border: 3px solid #14213d;
+    box-shadow: 6px 6px 0 #14213d;
+}
+
+/* the rooms page needs the full screen width */
+.rooms-main {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* ---------- extra: transitions and animation ---------- */
+nav a,
+.btn,
+button {
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s, box-shadow 0.2s, transform 0.2s;
+}
+
+.btn:hover,
+button:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 #14213d;
+}
+
+.btn:active,
+button:active {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 #14213d;
+}
+
+.room-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.room-card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0 #14213d;
+}
+
+.room-box img {
+    transition: transform 0.6s;
+}
+
+.room-box:hover img {
+    transform: scale(1.06);
+}
+
+.commodity {
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.commodity:hover {
+    transform: translateX(8px);
+}
+
+/* pages fade in when they load */
+main {
+    animation: fadein 0.6s ease;
+}
+
+@keyframes fadein {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

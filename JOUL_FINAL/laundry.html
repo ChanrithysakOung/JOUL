@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOUL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a class="logo" href="index.html">JOUL</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="commodities.html" class="current">Commodities</a></li>
+                <li><a href="contact.html">Contact</a></li> 
+            </ul>
+         </nav>
+    </header>
+
+    <main>
+        <h1>Laundry Room Booking</h1>  
+
+        <form class="booking" action="#" method="get">
+
+            <fieldset> 
+                <legend>Tenant Information</legend>
+
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="room">Room number</label>
+                <input type="text" id="room" name="room" required>
+
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" name="phone" required>  
+            </fieldset>
+
+            <fieldset>
+                <legend>Booking Details</legend>
+
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Time slot</label>
+                <select id="time" name="time" required>
+                    <option value="">-- choose --</option>
+                    <option>Morning</option>
+                    <option>Afternoon</option>
+                    <option>Evening</option>
+                </select>
+            </fieldset> 
+
+            <fieldset>
+                <legend>Service</legend>
+
+                <div class="choice">
+                    <input type="radio" id="washer" name="service" value="washer" checked>
+                    <label for="washer">Washing machine</label>
+                </div>
+
+                <div class="choice">
+                    <input type="radio" id="dryer" name="service" value="dryer">
+                    <label for="dryer">Dryer</label>
+                </div>
+
+                <div class="choice">
+                    <input type="radio" id="both" name="service" value="both">
+                    <label for="both">Both</label>
+                </div>
+            </fieldset>
+
+
+            <button type="submit">Book now</button> 
+
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 JOUL Rental Building. All rights reserved.</p>
+        <p>INFO 250: Web Development I Final Project | Khay Soneitr, Oung Chanrithysak &amp; Sun Khingleak</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#e3e8f5"/>
+<rect y="370" width="800" height="130" fill="#aab0c0"/>
+<rect y="364" width="800" height="8" fill="#14213d" opacity=".18"/>
+<rect x="100" y="170" width="330" height="14" fill="#c58b4e" stroke="#14213d" stroke-width="3"/><rect x="104" y="136" width="322" height="34" fill="#ff6b2c" stroke="#14213d" stroke-width="3"/><rect x="104" y="184" width="10" height="186" fill="#14213d"/><rect x="416" y="184" width="10" height="186" fill="#14213d"/><line x1="440" y1="170" x2="474" y2="340" stroke="#14213d" stroke-width="6"/><line x1="470" y1="170" x2="504" y2="340" stroke="#14213d" stroke-width="6"/><line x1="447" y1="204" x2="477" y2="204" stroke="#14213d" stroke-width="4"/><line x1="454" y1="238" x2="484" y2="238" stroke="#14213d" stroke-width="4"/><line x1="460" y1="272" x2="490" y2="272" stroke="#14213d" stroke-width="4"/><line x1="467" y1="306" x2="497" y2="306" stroke="#14213d" stroke-width="4"/><rect x="110" y="260" width="300" height="108" fill="#d9ddea" opacity=".0"/><rect x="180" y="285" width="180" height="70" rx="14" fill="#2a9d8f" stroke="#14213d" stroke-width="4"/>
+<rect x="162" y="325" width="36" height="76" rx="12" fill="#2a9d8f" stroke="#14213d" stroke-width="4"/>
+<rect x="342" y="325" width="36" height="76" rx="12" fill="#2a9d8f" stroke="#14213d" stroke-width="4"/>
+<rect x="194" y="339" width="152" height="50" rx="8" fill="#2a9d8f" stroke="#14213d" stroke-width="3" opacity=".85"/><rect x="552" y="62" width="166" height="166" fill="#fff" stroke="#14213d" stroke-width="4"/>
+<rect x="560" y="70" width="150" height="150" fill="#9fd3f0"/>
+<rect x="632.0" y="70" width="6" height="150" fill="#fff"/>
+<rect x="560" y="142.0" width="150" height="6" fill="#fff"/><rect x="540" y="300" width="170" height="12" fill="#c58b4e" stroke="#14213d" stroke-width="3"/>
+<rect x="548" y="312" width="8" height="58" fill="#14213d"/><rect x="694" y="312" width="8" height="58" fill="#14213d"/>
+<rect x="591" y="262" width="60" height="38" fill="#2b2b2b" stroke="#14213d" stroke-width="3"/>
+<rect x="595" y="266" width="52" height="28" fill="#6ec1e4"/>
+<rect x="613" y="296" width="16" height="4" fill="#14213d"/><rect x="497" y="250" width="6" height="120" fill="#14213d"/>
+<path d="M476 250 L524 250 L514 216 L486 216 Z" fill="#ffd23f" stroke="#14213d" stroke-width="3"/>
+</svg>
